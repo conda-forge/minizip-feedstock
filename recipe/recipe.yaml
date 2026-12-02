@@ -18,7 +18,7 @@ source:
       then: gtest_shared_main.patch
 
 build:
-  number: 2
+  number: 3
 
 requirements:
   build:
